@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-30T12:08:00.630881+00:00",
+  "updatedAt": "2026-11-30T18:07:32.676899+00:00",
   "forecastSource": "https://meteo.hr/prognoze.php?section=prognoze_model&param=7d",
   "forecastLocation": "Zagreb-Maksimir",
   "forecast": [
     {
       "date": "Ponedjeljak30.11.2026.",
       "night": "",
-      "morning": "Malo oblačno",
+      "morning": "",
       "afternoon": "Umjereno oblačno",
-      "evening": "Pretežno oblačno",
-      "temperature": "0.7 °C / -2.5 °C",
-      "wind": "Slab sjeveroistočni",
+      "evening": "Umjereno oblačno",
+      "temperature": "1.2 °C / -3.2 °C",
+      "wind": "Slab istočni",
       "precipitation": "",
-      "maxTemperatureC": 0.7,
+      "maxTemperatureC": 1.2,
       "heatPoints": 0.0
     },
     {
@@ -21,10 +21,10 @@
       "morning": "Sunčano",
       "afternoon": "Sunčano",
       "evening": "Vedro",
-      "temperature": "-0.6 °C / -5.6 °C",
+      "temperature": "-0.5 °C / -5.5 °C",
       "wind": "Slab sjeveroistočni",
       "precipitation": "",
-      "maxTemperatureC": -0.6,
+      "maxTemperatureC": -0.5,
       "heatPoints": 0.0
     },
     {
@@ -33,19 +33,19 @@
       "morning": "Sunčano",
       "afternoon": "Sunčano",
       "evening": "Malo oblačno",
-      "temperature": "0.3 °C / -6.9 °C",
+      "temperature": "0.5 °C / -6.9 °C",
       "wind": "Tišina",
       "precipitation": "",
-      "maxTemperatureC": 0.3,
+      "maxTemperatureC": 0.5,
       "heatPoints": 0.0
     },
     {
       "date": "Četvrtak03.12.2026.",
       "night": "Vedro",
-      "morning": "Sunčano",
-      "afternoon": "Sunčano",
+      "morning": "Malo oblačno",
+      "afternoon": "Malo oblačno",
       "evening": "Vedro",
-      "temperature": "2.8 °C / -7.1 °C",
+      "temperature": "2.8 °C / -6.9 °C",
       "wind": "Tišina",
       "precipitation": "",
       "maxTemperatureC": 2.8,

@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-08T12:07:43.047278+00:00",
+  "updatedAt": "2026-12-08T18:06:41.120162+00:00",
   "forecastSource": "https://meteo.hr/prognoze.php?section=prognoze_model&param=7d",
   "forecastLocation": "Zagreb-Maksimir",
   "forecast": [
     {
       "date": "Utorak08.12.2026.",
       "night": "",
-      "morning": "Umjereno oblačno",
+      "morning": "",
       "afternoon": "Umjereno oblačno",
       "evening": "Pretežno oblačno",
-      "temperature": "0.5 °C / -4.5 °C",
+      "temperature": "1.4 °C / -1.3 °C",
       "wind": "Tišina",
       "precipitation": "",
-      "maxTemperatureC": 0.5,
+      "maxTemperatureC": 1.4,
       "heatPoints": 0.0
     },
     {
@@ -21,34 +21,34 @@
       "morning": "Magla, malo do umjereno oblačno",
       "afternoon": "Potpuno oblačno",
       "evening": "Pretežno oblačno",
-      "temperature": "1.7 °C / -2.5 °C",
+      "temperature": "2.1 °C / -2.5 °C",
       "wind": "Tišina",
       "precipitation": "",
-      "maxTemperatureC": 1.7,
+      "maxTemperatureC": 2.1,
       "heatPoints": 0.0
     },
     {
       "date": "Četvrtak10.12.2026.",
       "night": "Potpuno oblačno",
-      "morning": "Malo oblačno",
-      "afternoon": "Sunčano",
+      "morning": "Umjereno oblačno",
+      "afternoon": "Malo oblačno",
       "evening": "Pretežno oblačno",
-      "temperature": "6.6 °C / 0.1 °C",
+      "temperature": "7.0 °C / -0.4 °C",
       "wind": "Tišina",
       "precipitation": "",
-      "maxTemperatureC": 6.6,
+      "maxTemperatureC": 7.0,
       "heatPoints": 0.0
     },
     {
       "date": "Petak11.12.2026.",
-      "night": "Pretežno oblačno",
-      "morning": "Umjereno oblačno",
-      "afternoon": "Umjereno oblačno",
+      "night": "Potpuno oblačno",
+      "morning": "Pretežno oblačno",
+      "afternoon": "Pretežno oblačno",
       "evening": "Umjereno oblačno",
-      "temperature": "8.3 °C / 1.0 °C",
+      "temperature": "9.4 °C / 1.0 °C",
       "wind": "Slab sjeverozapadni",
       "precipitation": "",
-      "maxTemperatureC": 8.3,
+      "maxTemperatureC": 9.4,
       "heatPoints": 0.0
     },
     {

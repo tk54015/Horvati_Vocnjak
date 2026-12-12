@@ -1,28 +1,16 @@
 {
-  "updatedAt": "2026-12-12T00:16:27.446605+00:00",
+  "updatedAt": "2026-12-12T06:09:55.831963+00:00",
   "forecastSource": "https://meteo.hr/prognoze.php?section=prognoze_model&param=7d",
   "forecastLocation": "Zagreb-Maksimir",
   "forecast": [
     {
-      "date": "Petak11.12.2026.",
-      "night": "",
-      "morning": "",
-      "afternoon": "",
-      "evening": "Malo oblačno",
-      "temperature": "3.0 °C / 0.7 °C",
-      "wind": "Tišina",
-      "precipitation": "",
-      "maxTemperatureC": 3.0,
-      "heatPoints": 0.0
-    },
-    {
       "date": "Subota12.12.2026.",
-      "night": "Umjereno oblačno",
+      "night": "Malo oblačno",
       "morning": "Sunčano",
       "afternoon": "Umjereno oblačno",
       "evening": "Vedro",
-      "temperature": "5.4 °C / -0.2 °C",
-      "wind": "Slab jugozapadni",
+      "temperature": "5.4 °C / -1.4 °C",
+      "wind": "Tišina",
       "precipitation": "",
       "maxTemperatureC": 5.4,
       "heatPoints": 0.0
@@ -33,22 +21,22 @@
       "morning": "Pretežno oblačno",
       "afternoon": "Pretežno oblačno",
       "evening": "Pretežno oblačno",
-      "temperature": "7.4 °C / -1.5 °C",
+      "temperature": "8.1 °C / -1.7 °C",
       "wind": "Slab jugozapadni",
       "precipitation": "",
-      "maxTemperatureC": 7.4,
+      "maxTemperatureC": 8.1,
       "heatPoints": 0.0
     },
     {
       "date": "Ponedjeljak14.12.2026.",
       "night": "Potpuno oblačno",
-      "morning": "Malo oblačno",
-      "afternoon": "Pretežno oblačno",
-      "evening": "Potpuno oblačno",
-      "temperature": "10.4 °C / 3.9 °C",
+      "morning": "Pretežno oblačno",
+      "afternoon": "Potpuno oblačno",
+      "evening": "Pretežno oblačno",
+      "temperature": "9.5 °C / 3.2 °C",
       "wind": "Slab sjeverozapadni",
       "precipitation": "",
-      "maxTemperatureC": 10.4,
+      "maxTemperatureC": 9.5,
       "heatPoints": 0.0
     },
     {
@@ -57,9 +45,9 @@
       "morning": "Potpuno oblačno",
       "afternoon": "Potpuno oblačno",
       "evening": "Vedro",
-      "temperature": "5.6 °C / 3.1 °C",
+      "temperature": "5.6 °C / 2.0 °C",
       "wind": "Tišina",
-      "precipitation": "0.2 mm",
+      "precipitation": "0.1 mm",
       "maxTemperatureC": 5.6,
       "heatPoints": 0.0
     },
@@ -86,20 +74,32 @@
       "precipitation": "",
       "maxTemperatureC": 9.5,
       "heatPoints": 0.0
+    },
+    {
+      "date": "Petak18.12.2026.",
+      "night": "Malo oblačno",
+      "morning": "Malo oblačno",
+      "afternoon": "Sunčano",
+      "evening": "Malo oblačno",
+      "temperature": "11.3 °C / 3.7 °C",
+      "wind": "Slab jugozapadni",
+      "precipitation": "0.3 mm",
+      "maxTemperatureC": 11.3,
+      "heatPoints": 0.0
     }
   ],
   "rainfall24h": {
-    "observationDate": "2026-12-10",
-    "measurementEndDate": "2026-12-11",
-    "measurementPeriod": "11.12.2026 u 7 sati",
-    "recordedAt": "2026-12-11T06:11:00.209835+00:00",
+    "observationDate": "2026-12-11",
+    "measurementEndDate": "2026-12-12",
+    "measurementPeriod": "12.12.2026 u 7 sati",
+    "recordedAt": "2026-12-12T06:09:55.831963+00:00",
     "rainfallMm": 0.0,
     "stationReported": false,
-    "periodStartDate": "2026-12-10",
-    "openMeteoRainfallMm": 2.0,
-    "openMeteoMaxTemperatureC": 7.3,
+    "periodStartDate": "2026-12-11",
+    "openMeteoRainfallMm": 2.5,
+    "openMeteoMaxTemperatureC": 9.3,
     "openMeteoSource": "https://archive-api.open-meteo.com/v1/archive?latitude=45.71205&longitude=15.81212&start_date=2026-06-30&end_date=2026-12-11&daily=temperature_2m_max,precipitation_sum&timezone=Europe%2FZagreb",
-    "maxTemperatureC": 7.3,
+    "maxTemperatureC": 9.3,
     "heatPoints": 0.0,
     "source": "https://meteo.hr/podaci.php?section=podaci_vrijeme&param=oborina"
   },
@@ -2423,16 +2423,18 @@
     },
     {
       "observationDate": "2026-12-11",
-      "recordedAt": "2026-12-12T00:16:27.446605+00:00",
-      "rainfallMm": "NEPOZNATO",
+      "measurementEndDate": "2026-12-12",
+      "measurementPeriod": "12.12.2026 u 7 sati",
+      "recordedAt": "2026-12-12T06:09:55.831963+00:00",
+      "rainfallMm": 0.0,
       "stationReported": false,
-      "source": "https://meteo.hr/podaci.php?section=podaci_vrijeme&param=oborina",
+      "periodStartDate": "2026-12-11",
       "openMeteoRainfallMm": 2.5,
       "openMeteoMaxTemperatureC": 9.3,
       "openMeteoSource": "https://archive-api.open-meteo.com/v1/archive?latitude=45.71205&longitude=15.81212&start_date=2026-06-30&end_date=2026-12-11&daily=temperature_2m_max,precipitation_sum&timezone=Europe%2FZagreb",
       "maxTemperatureC": 9.3,
       "heatPoints": 0.0,
-      "rainfallStatus": "unknown"
+      "source": "https://meteo.hr/podaci.php?section=podaci_vrijeme&param=oborina"
     }
   ]
 }

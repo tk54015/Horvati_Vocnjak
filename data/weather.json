@@ -1,42 +1,30 @@
 {
-  "updatedAt": "2026-12-13T00:17:35.255528+00:00",
+  "updatedAt": "2026-12-13T06:10:21.462587+00:00",
   "forecastSource": "https://meteo.hr/prognoze.php?section=prognoze_model&param=7d",
   "forecastLocation": "Zagreb-Maksimir",
   "forecast": [
     {
-      "date": "Subota12.12.2026.",
-      "night": "",
-      "morning": "",
-      "afternoon": "",
-      "evening": "Vedro",
-      "temperature": "1.2 °C / 0.1 °C",
-      "wind": "Tišina",
-      "precipitation": "",
-      "maxTemperatureC": 1.2,
-      "heatPoints": 0.0
-    },
-    {
       "date": "Nedjelja13.12.2026.",
       "night": "Vedro",
-      "morning": "Pretežno oblačno",
+      "morning": "Umjereno oblačno",
       "afternoon": "Pretežno oblačno",
       "evening": "Potpuno oblačno",
-      "temperature": "6.9 °C / -1.5 °C",
+      "temperature": "7.0 °C / -2.6 °C",
       "wind": "Tišina",
       "precipitation": "",
-      "maxTemperatureC": 6.9,
+      "maxTemperatureC": 7.0,
       "heatPoints": 0.0
     },
     {
       "date": "Ponedjeljak14.12.2026.",
-      "night": "Pretežno oblačno",
-      "morning": "Pretežno oblačno",
+      "night": "Umjereno oblačno",
+      "morning": "Umjereno oblačno",
       "afternoon": "Potpuno oblačno",
       "evening": "Pretežno oblačno",
-      "temperature": "10.2 °C / 3.8 °C",
+      "temperature": "9.4 °C / 3.8 °C",
       "wind": "Slab zapadni",
       "precipitation": "",
-      "maxTemperatureC": 10.2,
+      "maxTemperatureC": 9.4,
       "heatPoints": 0.0
     },
     {
@@ -44,11 +32,11 @@
       "night": "Pretežno oblačno",
       "morning": "Potpuno oblačno",
       "afternoon": "Pretežno oblačno",
-      "evening": "Malo oblačno",
-      "temperature": "6.0 °C / 1.1 °C",
+      "evening": "Umjereno oblačno",
+      "temperature": "6.7 °C / 2.4 °C",
       "wind": "Tišina",
       "precipitation": "",
-      "maxTemperatureC": 6.0,
+      "maxTemperatureC": 6.7,
       "heatPoints": 0.0
     },
     {
@@ -86,20 +74,32 @@
       "precipitation": "",
       "maxTemperatureC": 14.0,
       "heatPoints": 0.0
+    },
+    {
+      "date": "Subota19.12.2026.",
+      "night": "Promjenljivo oblačno uz malu količinu kiše",
+      "morning": "Umjereno oblačno",
+      "afternoon": "Oblačno uz malu količinu kiše",
+      "evening": "Promjenljivo oblačno uz malu količinu kiše",
+      "temperature": "12.1 °C / 7.3 °C",
+      "wind": "Slab do umjeren južni",
+      "precipitation": "3.4 mm",
+      "maxTemperatureC": 12.1,
+      "heatPoints": 0.0
     }
   ],
   "rainfall24h": {
-    "observationDate": "2026-12-11",
-    "measurementEndDate": "2026-12-12",
-    "measurementPeriod": "12.12.2026 u 7 sati",
-    "recordedAt": "2026-12-12T06:09:55.831963+00:00",
+    "observationDate": "2026-12-12",
+    "measurementEndDate": "2026-12-13",
+    "measurementPeriod": "13.12.2026 u 7 sati",
+    "recordedAt": "2026-12-13T06:10:21.462587+00:00",
     "rainfallMm": 0.0,
     "stationReported": false,
-    "periodStartDate": "2026-12-11",
-    "openMeteoRainfallMm": 2.5,
-    "openMeteoMaxTemperatureC": 9.3,
+    "periodStartDate": "2026-12-12",
+    "openMeteoRainfallMm": 0.0,
+    "openMeteoMaxTemperatureC": 7.6,
     "openMeteoSource": "https://archive-api.open-meteo.com/v1/archive?latitude=45.71205&longitude=15.81212&start_date=2026-06-30&end_date=2026-12-12&daily=temperature_2m_max,precipitation_sum&timezone=Europe%2FZagreb",
-    "maxTemperatureC": 9.3,
+    "maxTemperatureC": 7.6,
     "heatPoints": 0.0,
     "source": "https://meteo.hr/podaci.php?section=podaci_vrijeme&param=oborina"
   },
@@ -2438,16 +2438,18 @@
     },
     {
       "observationDate": "2026-12-12",
-      "recordedAt": "2026-12-13T00:17:35.255528+00:00",
-      "rainfallMm": "NEPOZNATO",
+      "measurementEndDate": "2026-12-13",
+      "measurementPeriod": "13.12.2026 u 7 sati",
+      "recordedAt": "2026-12-13T06:10:21.462587+00:00",
+      "rainfallMm": 0.0,
       "stationReported": false,
-      "source": "https://meteo.hr/podaci.php?section=podaci_vrijeme&param=oborina",
+      "periodStartDate": "2026-12-12",
       "openMeteoRainfallMm": 0.0,
       "openMeteoMaxTemperatureC": 7.6,
       "openMeteoSource": "https://archive-api.open-meteo.com/v1/archive?latitude=45.71205&longitude=15.81212&start_date=2026-06-30&end_date=2026-12-12&daily=temperature_2m_max,precipitation_sum&timezone=Europe%2FZagreb",
       "maxTemperatureC": 7.6,
       "heatPoints": 0.0,
-      "rainfallStatus": "unknown"
+      "source": "https://meteo.hr/podaci.php?section=podaci_vrijeme&param=oborina"
     }
   ]
 }

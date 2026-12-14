@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-14T12:09:43.688184+00:00",
+  "updatedAt": "2026-12-14T18:07:07.986473+00:00",
   "forecastSource": "https://meteo.hr/prognoze.php?section=prognoze_model&param=7d",
   "forecastLocation": "Zagreb-Maksimir",
   "forecast": [
     {
       "date": "Ponedjeljak14.12.2026.",
       "night": "",
-      "morning": "Pretežno oblačno",
+      "morning": "",
       "afternoon": "Potpuno oblačno",
       "evening": "Pretežno oblačno",
-      "temperature": "8.5 °C / 3.1 °C",
+      "temperature": "9.0 °C / 3.9 °C",
       "wind": "Slab zapadni",
       "precipitation": "",
-      "maxTemperatureC": 8.5,
+      "maxTemperatureC": 9.0,
       "heatPoints": 0.0
     },
     {
@@ -20,23 +20,23 @@
       "night": "Potpuno oblačno",
       "morning": "Potpuno oblačno",
       "afternoon": "Pretežno oblačno",
-      "evening": "Umjereno oblačno",
-      "temperature": "6.5 °C / 1.7 °C",
+      "evening": "Malo oblačno",
+      "temperature": "6.3 °C / 2.1 °C",
       "wind": "Tišina",
       "precipitation": "",
-      "maxTemperatureC": 6.5,
+      "maxTemperatureC": 6.3,
       "heatPoints": 0.0
     },
     {
       "date": "Srijeda16.12.2026.",
       "night": "Malo oblačno",
       "morning": "Magla, malo do umjereno oblačno",
-      "afternoon": "Sunčano",
-      "evening": "Malo oblačno",
-      "temperature": "7.5 °C / 1.5 °C",
+      "afternoon": "Malo oblačno",
+      "evening": "Magla, malo do umjereno oblačno",
+      "temperature": "7.7 °C / 2.2 °C",
       "wind": "Tišina",
       "precipitation": "",
-      "maxTemperatureC": 7.5,
+      "maxTemperatureC": 7.7,
       "heatPoints": 0.0
     },
     {
@@ -45,10 +45,10 @@
       "morning": "Malo oblačno",
       "afternoon": "Malo oblačno",
       "evening": "Umjereno oblačno",
-      "temperature": "10.1 °C / 1.7 °C",
+      "temperature": "10.9 °C / 2.8 °C",
       "wind": "Slab jugozapadni",
       "precipitation": "0.1 mm",
-      "maxTemperatureC": 10.1,
+      "maxTemperatureC": 10.9,
       "heatPoints": 0.0
     },
     {
